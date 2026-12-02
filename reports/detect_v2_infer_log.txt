@@ -1,0 +1,229 @@
+{
+ "audit": {
+  "images": 200,
+  "countable": 173,
+  "dense_excluded": 26,
+  "corrupt": 1,
+  "note": "visual audit by Claude of all 200 held-out val images; boxes for missed vehicles not drawn"
+ },
+ "teacher_label_quality": {
+  "boxes": 969,
+  "false_positives": 15,
+  "box_precision": 0.985,
+  "class_precision_by_teacher_label": {
+   "car": 0.984,
+   "motorcycle": 1.0,
+   "bus": 0.733,
+   "truck": 0.21
+  },
+  "confusion": {
+   "car": {
+    "car": 667,
+    "motorcycle": 9,
+    "truck": 2
+   },
+   "truck": {
+    "car": 138,
+    "truck": 37,
+    "bus": 1
+   },
+   "bus": {
+    "car": 4,
+    "bus": 11
+   },
+   "motorcycle": {
+    "motorcycle": 85
+   }
+  }
+ },
+ "count_vs_audited_gt": {
+  "teacher_yolo11x_pseudolabels": {
+   "n_images": 173,
+   "car": {
+    "MAE": 1.636,
+    "bias": -1.497,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.686
+   },
+   "motorcycle": {
+    "MAE": 1.682,
+    "bias": -1.682,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.198
+   },
+   "bus": {
+    "MAE": 0.087,
+    "bias": -0.04,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.476
+   },
+   "truck": {
+    "MAE": 0.786,
+    "bias": 0.682,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.8
+   },
+   "total": {
+    "MAE": 2.538,
+    "bias": -2.538,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.66
+   },
+   "total_count_pearson": 0.868,
+   "total_MAE_night": 2.618
+  },
+  "student_v1_yolo11n_finetuned": {
+   "n_images": 173,
+   "car": {
+    "MAE": 2.116,
+    "bias": -2.058,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.582
+   },
+   "motorcycle": {
+    "MAE": 1.676,
+    "bias": -1.653,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.207
+   },
+   "bus": {
+    "MAE": 0.197,
+    "bias": 0.116,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.667
+   },
+   "truck": {
+    "MAE": 0.977,
+    "bias": 0.815,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.689
+   },
+   "total": {
+    "MAE": 2.884,
+    "bias": -2.78,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.621
+   },
+   "total_count_pearson": 0.777,
+   "total_MAE_night": 2.794
+  },
+  "baseline_yolo11n_coco": {
+   "n_images": 173,
+   "car": {
+    "MAE": 3.202,
+    "bias": -3.133,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.365
+   },
+   "motorcycle": {
+    "MAE": 1.936,
+    "bias": -1.936,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.077
+   },
+   "bus": {
+    "MAE": 0.173,
+    "bias": 0.058,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.524
+   },
+   "truck": {
+    "MAE": 0.416,
+    "bias": 0.069,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.333
+   },
+   "total": {
+    "MAE": 4.954,
+    "bias": -4.942,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.337
+   },
+   "total_count_pearson": 0.477,
+   "total_MAE_night": 3.912
+  },
+  "student_v2_yolo11n": {
+   "n_images": 173,
+   "car": {
+    "MAE": 1.543,
+    "bias": 0.63,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.908
+   },
+   "motorcycle": {
+    "MAE": 1.451,
+    "bias": -1.37,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.328
+   },
+   "bus": {
+    "MAE": 0.168,
+    "bias": 0.064,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.571
+   },
+   "truck": {
+    "MAE": 0.335,
+    "bias": -0.023,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.311
+   },
+   "total": {
+    "MAE": 1.936,
+    "bias": -0.699,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.824
+   },
+   "total_count_pearson": 0.846,
+   "total_MAE_night": 1.559
+  }
+ }
+}
+Ultralytics 8.4.224 🚀 Python-3.12.9 torch-2.15.0 MPS (Apple M4)
+YOLO11n summary (fused): 101 layers, 2,597,780 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3528.4±997.1 MB/s, size: 98.7 KB)
+[K[34m[1mval: [0mScanning /Users/sukitsupaluckwatjana/Documents/DSDE/DSDE/labels/vehicles_audited/labels/val... 200 images, 36 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 200/200 6.0Kit/s 0.0s
+[34m[1mval: [0mNew cache created: /Users/sukitsupaluckwatjana/Documents/DSDE/DSDE/labels/vehicles_audited/labels/val.cache
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 1/13 1.8it/s 0.2s<6.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 3/13 4.6it/s 0.3s<2.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 5/13 6.5it/s 0.5s<1.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 7/13 7.7it/s 0.7s<0.8s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 9/13 8.5it/s 0.9s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 11/13 9.0it/s 1.1s<0.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 12/13 9.3it/s 1.2s<0.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 13/13 9.8it/s 1.3s
+                   all        200        956      0.504      0.506      0.493      0.361
+Speed: 0.1ms preprocess, 1.2ms inference, 0.0ms loss, 2.9ms postprocess per image
+Ultralytics 8.4.224 🚀 Python-3.12.9 torch-2.15.0 MPS (Apple M4)
+YOLO11n summary (fused): 101 layers, 2,597,780 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3502.4±1212.6 MB/s, size: 102.2 KB)
+[K[34m[1mval: [0mScanning /Users/sukitsupaluckwatjana/Documents/DSDE/DSDE/labels/vehicles_audited/labels/val.cache... 200 images, 36 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 200/200 209.7Mit/s 0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 1/13 1.9it/s 0.2s<6.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 2/13 3.9it/s 0.3s<2.8s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 3/13 5.5it/s 0.4s<1.8s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 4/13 6.5it/s 0.5s<1.4s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 5/13 7.3it/s 0.6s<1.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 6/13 7.8it/s 0.7s<0.9s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 7/13 8.1it/s 0.8s<0.7s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 61% ━━━━━━━───── 8/13 8.4it/s 0.9s<0.6s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 9/13 8.5it/s 1.1s<0.5s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 10/13 8.6it/s 1.2s<0.4s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 11/13 8.7it/s 1.3s<0.2s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 12/13 8.6it/s 1.4s<0.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 13/13 8.5it/s 1.5s
+                   all        200        956      0.463      0.452      0.435      0.327
+Speed: 0.1ms preprocess, 1.2ms inference, 0.0ms loss, 3.7ms postprocess per image
+{
+ "student_v1": {
+  "mAP50": 0.493,
+  "mAP50_95": 0.361,
+  "per_class_mAP50": {
+   "car": 0.792,
+   "motorcycle": 0.661,
+   "bus": 0.431,
+   "truck": 0.086
+  }
+ },
+ "student_v2": {
+  "mAP50": 0.435,
+  "mAP50_95": 0.327,
+  "per_class_mAP50": {
+   "car": 0.836,
+   "motorcycle": 0.549,
+   "bus": 0.285,
+   "truck": 0.071
+  }
+ }
+}
+[detect v2] inferred 0/60225
+[detect v2] inferred 6400/60225
+[detect v2] inferred 12800/60225
+[detect v2] inferred 19200/60225
+[detect v2] inferred 25600/60225
+[detect v2] inferred 32000/60225
+[detect v2] inferred 38400/60225
+[detect v2] inferred 44800/60225
+[detect v2] inferred 51200/60225
+[detect v2] inferred 57600/60225
+[detect v2] 564703 detections on 60225 images

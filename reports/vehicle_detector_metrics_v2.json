@@ -1,0 +1,203 @@
+{
+ "audit": {
+  "images": 200,
+  "countable": 173,
+  "dense_excluded": 26,
+  "corrupt": 1,
+  "note": "visual audit by Claude of all 200 held-out val images; boxes for missed vehicles not drawn"
+ },
+ "teacher_label_quality": {
+  "boxes": 969,
+  "false_positives": 15,
+  "box_precision": 0.985,
+  "class_precision_by_teacher_label": {
+   "car": 0.984,
+   "motorcycle": 1.0,
+   "bus": 0.733,
+   "truck": 0.21
+  },
+  "confusion": {
+   "car": {
+    "car": 667,
+    "motorcycle": 9,
+    "truck": 2
+   },
+   "truck": {
+    "car": 138,
+    "truck": 37,
+    "bus": 1
+   },
+   "bus": {
+    "car": 4,
+    "bus": 11
+   },
+   "motorcycle": {
+    "motorcycle": 85
+   }
+  }
+ },
+ "count_vs_audited_gt": {
+  "teacher_yolo11x_pseudolabels": {
+   "n_images": 173,
+   "car": {
+    "MAE": 1.636,
+    "bias": -1.497,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.686
+   },
+   "motorcycle": {
+    "MAE": 1.682,
+    "bias": -1.682,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.198
+   },
+   "bus": {
+    "MAE": 0.087,
+    "bias": -0.04,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.476
+   },
+   "truck": {
+    "MAE": 0.786,
+    "bias": 0.682,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.8
+   },
+   "total": {
+    "MAE": 2.538,
+    "bias": -2.538,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.66
+   },
+   "total_count_pearson": 0.868,
+   "total_MAE_night": 2.618
+  },
+  "student_v1_yolo11n_finetuned": {
+   "n_images": 173,
+   "car": {
+    "MAE": 2.116,
+    "bias": -2.058,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.582
+   },
+   "motorcycle": {
+    "MAE": 1.676,
+    "bias": -1.653,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.207
+   },
+   "bus": {
+    "MAE": 0.197,
+    "bias": 0.116,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.667
+   },
+   "truck": {
+    "MAE": 0.977,
+    "bias": 0.815,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.689
+   },
+   "total": {
+    "MAE": 2.884,
+    "bias": -2.78,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.621
+   },
+   "total_count_pearson": 0.777,
+   "total_MAE_night": 2.794
+  },
+  "baseline_yolo11n_coco": {
+   "n_images": 173,
+   "car": {
+    "MAE": 3.202,
+    "bias": -3.133,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.365
+   },
+   "motorcycle": {
+    "MAE": 1.936,
+    "bias": -1.936,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.077
+   },
+   "bus": {
+    "MAE": 0.173,
+    "bias": 0.058,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.524
+   },
+   "truck": {
+    "MAE": 0.416,
+    "bias": 0.069,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.333
+   },
+   "total": {
+    "MAE": 4.954,
+    "bias": -4.942,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.337
+   },
+   "total_count_pearson": 0.477,
+   "total_MAE_night": 3.912
+  },
+  "student_v2_yolo11n": {
+   "n_images": 173,
+   "car": {
+    "MAE": 1.543,
+    "bias": 0.63,
+    "gt_mean": 4.988,
+    "recall_of_count": 0.908
+   },
+   "motorcycle": {
+    "MAE": 1.451,
+    "bias": -1.37,
+    "gt_mean": 2.098,
+    "recall_of_count": 0.328
+   },
+   "bus": {
+    "MAE": 0.168,
+    "bias": 0.064,
+    "gt_mean": 0.121,
+    "recall_of_count": 0.571
+   },
+   "truck": {
+    "MAE": 0.335,
+    "bias": -0.023,
+    "gt_mean": 0.26,
+    "recall_of_count": 0.311
+   },
+   "total": {
+    "MAE": 1.936,
+    "bias": -0.699,
+    "gt_mean": 7.468,
+    "recall_of_count": 0.824
+   },
+   "total_count_pearson": 0.846,
+   "total_MAE_night": 1.559
+  }
+ },
+ "mAP_vs_audited_boxes": {
+  "student_v1": {
+   "mAP50": 0.493,
+   "mAP50_95": 0.361,
+   "per_class_mAP50": {
+    "car": 0.792,
+    "motorcycle": 0.661,
+    "bus": 0.431,
+    "truck": 0.086
+   }
+  },
+  "student_v2": {
+   "mAP50": 0.435,
+   "mAP50_95": 0.327,
+   "per_class_mAP50": {
+    "car": 0.836,
+    "motorcycle": 0.549,
+    "bus": 0.285,
+    "truck": 0.071
+   }
+  }
+ }
+}

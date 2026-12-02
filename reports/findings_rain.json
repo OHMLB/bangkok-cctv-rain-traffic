@@ -1,0 +1,137 @@
+{
+ "n_camera_slots_daylight": 46960,
+ "validation": {
+  "cam_hour_auc_vs_openmeteo": 0.5731774853687914,
+  "cam_hour_spearman": 0.2117350309109092,
+  "daily_spearman": 0.5357142857142858,
+  "daily_wet_share": {
+   "2026-08-25": 0.05,
+   "2026-08-26": 0.018,
+   "2026-08-27": 0.028,
+   "2026-08-28": 0.037,
+   "2026-08-29": 0.22,
+   "2026-08-30": 0.153,
+   "2026-08-31": 0.087
+  },
+  "daily_openmeteo_mm_mean_per_cam_6to18": {
+   "2026-08-25": 0.25,
+   "2026-08-26": 0.11,
+   "2026-08-27": 0.69,
+   "2026-08-28": 0.92,
+   "2026-08-29": 1.26,
+   "2026-08-30": 0.32,
+   "2026-08-31": 0.87
+  },
+  "traffy_flood_tickets_total": 194,
+  "traffy_spearman_cam_day": 0.11920438610517328,
+  "traffy_mean_tickets_wet_vs_dry_camdays": {
+   "wet_share>=0.3": 0.3333333333333333,
+   "wet_share<0.1": 0.13737373737373737
+  }
+ },
+ "peak_pct_cameras_wet_by_day": {
+  "2026-08-25": 16.3,
+  "2026-08-26": 8.1,
+  "2026-08-27": 50.0,
+  "2026-08-28": 14.3,
+  "2026-08-29": 63.3,
+  "2026-08-30": 58.0,
+  "2026-08-31": 51.2
+ },
+ "storm_motion": {
+  "2026-08-25": {
+   "n_cameras": 32,
+   "n_inliers": 17,
+   "r2_inliers": 0.945,
+   "speed_kmh": 3.6,
+   "heading_deg": 100.0,
+   "first_onset": "11:00:00",
+   "median_onset": "16:20:00"
+  },
+  "2026-08-26": {
+   "n_cameras": 16,
+   "n_inliers": 8,
+   "r2_inliers": 0.987,
+   "speed_kmh": 2.0,
+   "heading_deg": 199.0,
+   "first_onset": "11:10:00",
+   "median_onset": "15:50:00"
+  },
+  "2026-08-27": {
+   "n_cameras": 18,
+   "n_inliers": 7,
+   "r2_inliers": 0.969,
+   "speed_kmh": 2.0,
+   "heading_deg": 309.0,
+   "first_onset": "11:30:00",
+   "median_onset": "14:00:00"
+  },
+  "2026-08-28": {
+   "n_cameras": 24,
+   "n_inliers": 6,
+   "r2_inliers": 0.998,
+   "speed_kmh": 2.2,
+   "heading_deg": 291.0,
+   "first_onset": "11:10:00",
+   "median_onset": "16:00:00"
+  },
+  "2026-08-29": {
+   "n_cameras": 85,
+   "n_inliers": 26,
+   "r2_inliers": 0.932,
+   "speed_kmh": 4.4,
+   "heading_deg": 353.0,
+   "first_onset": "11:20:00",
+   "median_onset": "13:50:00"
+  },
+  "2026-08-30": {
+   "n_cameras": 76,
+   "n_inliers": 51,
+   "r2_inliers": 0.524,
+   "speed_kmh": 21.7,
+   "heading_deg": 37.0,
+   "first_onset": "11:00:00",
+   "median_onset": "15:20:00"
+  },
+  "2026-08-31": {
+   "n_cameras": 58,
+   "n_inliers": 16,
+   "r2_inliers": 0.839,
+   "speed_kmh": 4.7,
+   "heading_deg": 83.0,
+   "first_onset": "11:10:00",
+   "median_onset": "16:30:00"
+  }
+ },
+ "drying": {
+  "median_wet_minutes_after_onset": 30.0,
+  "slowest_drying_top5": [
+   {
+    "camera_id": 599,
+    "location_en": "Surasak Intersection",
+    "median": 105.0
+   },
+   {
+    "camera_id": 225,
+    "location_en": "Footbridge near The Criminal Court on  Ratchadaphisek Road",
+    "median": 75.0
+   },
+   {
+    "camera_id": 224,
+    "location_en": "Footbridge near The Criminal Court on  Ratchadaphisek Road",
+    "median": 70.0
+   },
+   {
+    "camera_id": 1804,
+    "location_en": "On Nut Road",
+    "median": 65.0
+   },
+   {
+    "camera_id": 11,
+    "location_en": "Traffic Lights near Soi Rajavithi  6 on Rajavithi  Road",
+    "median": 60.0
+   }
+  ]
+ },
+ "rain_map_gif": "/Users/sukitsupaluckwatjana/Documents/DSDE/DSDE/reports/figures/rain_map_2026-08-29.gif"
+}

@@ -1,0 +1,20 @@
+{
+ "student_finetuned": {
+  "mAP50": 0.6028638116429423,
+  "mAP50_95": 0.44736787176011034,
+  "per_class_mAP50": {
+   "car": 0.7567677783817366,
+   "motorcycle": 0.7090457820499089,
+   "bus": 0.4016916086064847,
+   "truck": 0.5439500775336393
+  },
+  "count_MAE": 1.335,
+  "count_MAE_night": 1.0,
+  "n_val_images": 200
+ },
+ "baseline_yolo11n_coco": {
+  "count_MAE": 2.63,
+  "count_MAE_night": 1.65,
+  "n_val_images": 200
+ }
+}

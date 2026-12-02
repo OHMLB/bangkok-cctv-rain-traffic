@@ -1,0 +1,115 @@
+{
+ "clusters": {
+  "k": 2,
+  "silhouette": 0.264,
+  "sizes": {
+   "evening-peak": 32,
+   "all-day busy": 68
+  }
+ },
+ "rain_effect": {
+  "n_obs": 46960,
+  "wet_share": 0.08652044293015332,
+  "wet_effect_congestion_idx": {
+   "coef": -0.033,
+   "se": 0.0108,
+   "p": 0.002303442112934754,
+   "dry_mean": 0.535
+  },
+  "wet_effect_log_veh": {
+   "coef": -0.085,
+   "se": 0.0239,
+   "p": 0.0003869987079270436,
+   "dry_mean": 1.926
+  },
+  "wet_effect_n_car": {
+   "coef": -0.0199,
+   "se": 0.1229,
+   "p": 0.8711933791359221,
+   "dry_mean": 4.4
+  },
+  "wet_effect_n_motorcycle": {
+   "coef": -0.4253,
+   "se": 0.0771,
+   "p": 3.476450923811027e-08,
+   "dry_mean": 0.817
+  },
+  "wet_effect_n_bus": {
+   "coef": 0.0544,
+   "se": 0.0193,
+   "p": 0.004845549435023745,
+   "dry_mean": 0.302
+  },
+  "wet_effect_n_truck": {
+   "coef": -0.2246,
+   "se": 0.059,
+   "p": 0.00014222090044832612,
+   "dry_mean": 1.862
+  },
+  "wet_effect_congestion_pct_of_dry_mean": -6.2,
+  "wet_effect_motorcycle_share": {
+   "coef": -0.0448,
+   "p": 1.4142104678783668e-11
+  },
+  "camera_wet_vs_openmeteo": {
+   "coef_camera_wet": -0.033,
+   "t_camera_wet": -3.05,
+   "coef_openmeteo_rain": -0.0229,
+   "t_openmeteo": -5.79
+  },
+  "wet_by_period": {
+   "peak": {
+    "coef": -0.0122,
+    "p": 0.4054,
+    "pct": -2.3
+   },
+   "offpeak": {
+    "coef": -0.0391,
+    "p": 0.0006,
+    "pct": -7.3
+   }
+  },
+  "wet_effect_by_cluster": {
+   "all-day busy": {
+    "coef": -0.0269,
+    "p": 0.0319,
+    "pct": -4.8,
+    "n": 32064
+   },
+   "evening-peak": {
+    "coef": -0.0256,
+    "p": 0.0833,
+    "pct": -5.3,
+    "n": 14896
+   }
+  },
+  "detector_conf_wet_vs_dry": {
+   "bus": {
+    "0": 0.598,
+    "1": 0.562
+   },
+   "car": {
+    "0": 0.626,
+    "1": 0.659
+   },
+   "motorcycle": {
+    "0": 0.551,
+    "1": 0.519
+   },
+   "truck": {
+    "0": 0.562,
+    "1": 0.546
+   }
+  }
+ },
+ "event_study": {
+  "n_onsets": 548,
+  "mean_dev_pre": -0.0186,
+  "mean_dev_0_60": -0.0353,
+  "mean_dev_70_120": -0.0624
+ },
+ "weekday_vs_weekend_congestion": {
+  "false": 0.509,
+  "true": 0.412
+ }
+}

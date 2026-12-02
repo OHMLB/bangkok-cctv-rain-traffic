@@ -1,0 +1,21 @@
+ultralytics>=8.4
+torch>=2.5
+torchvision>=0.20
+pandas>=2.2
+numpy
+pyarrow
+duckdb
+scikit-learn
+statsmodels
+scipy
+matplotlib
+plotly
+pydeck
+streamlit
+opencv-python-headless
+pillow
+requests
+certifi
+joblib
+imagehash
+# optional orchestration: apache-airflow (DAG in dags/cctv_pipeline.py)

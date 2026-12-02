@@ -1,0 +1,10 @@
+<View>
+  <Header value="$hint"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true"/>
+  <RectangleLabels name="label" toName="image">
+    <Label value="car" background="#22c55e"/>
+    <Label value="motorcycle" background="#eab308"/>
+    <Label value="bus" background="#3b82f6"/>
+    <Label value="truck" background="#ef4444"/>
+  </RectangleLabels>
+</View>

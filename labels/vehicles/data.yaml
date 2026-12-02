@@ -1,0 +1,8 @@
+path: /Users/sukitsupaluckwatjana/Documents/DSDE/DSDE/labels/vehicles
+train: images/train
+val: images/val
+names:
+  0: car
+  1: motorcycle
+  2: bus
+  3: truck

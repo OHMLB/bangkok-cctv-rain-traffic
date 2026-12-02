@@ -1,0 +1,13 @@
+{
+ "n": 311,
+ "n_wet": 146,
+ "cameras": 94,
+ "f1": 0.7418181818181818,
+ "auc": 0.8746367787463677,
+ "acc": 0.7717041800643086,
+ "f1_day": 0.7272727272727273,
+ "auc_day": 0.8871871871871873,
+ "f1_night": 0.7552447552447552,
+ "auc_night": 0.7194444444444443,
+ "note": "GroupKFold(5) by camera; features = ResNet50 embedding + difference vs dry-reference day"
+}

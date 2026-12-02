@@ -1,0 +1,65 @@
+{
+ "2026-08-25": {
+  "n_cameras": 32,
+  "n_inliers": 17,
+  "r2_inliers": 0.945,
+  "speed_kmh": 3.6,
+  "heading_deg": 100.0,
+  "first_onset": "11:00:00",
+  "median_onset": "16:20:00"
+ },
+ "2026-08-26": {
+  "n_cameras": 16,
+  "n_inliers": 8,
+  "r2_inliers": 0.987,
+  "speed_kmh": 2.0,
+  "heading_deg": 199.0,
+  "first_onset": "11:10:00",
+  "median_onset": "15:50:00"
+ },
+ "2026-08-27": {
+  "n_cameras": 18,
+  "n_inliers": 7,
+  "r2_inliers": 0.969,
+  "speed_kmh": 2.0,
+  "heading_deg": 309.0,
+  "first_onset": "11:30:00",
+  "median_onset": "14:00:00"
+ },
+ "2026-08-28": {
+  "n_cameras": 24,
+  "n_inliers": 6,
+  "r2_inliers": 0.998,
+  "speed_kmh": 2.2,
+  "heading_deg": 291.0,
+  "first_onset": "11:10:00",
+  "median_onset": "16:00:00"
+ },
+ "2026-08-29": {
+  "n_cameras": 85,
+  "n_inliers": 26,
+  "r2_inliers": 0.932,
+  "speed_kmh": 4.4,
+  "heading_deg": 353.0,
+  "first_onset": "11:20:00",
+  "median_onset": "13:50:00"
+ },
+ "2026-08-30": {
+  "n_cameras": 76,
+  "n_inliers": 51,
+  "r2_inliers": 0.524,
+  "speed_kmh": 21.7,
+  "heading_deg": 37.0,
+  "first_onset": "11:00:00",
+  "median_onset": "15:20:00"
+ },
+ "2026-08-31": {
+  "n_cameras": 58,
+  "n_inliers": 16,
+  "r2_inliers": 0.839,
+  "speed_kmh": 4.7,
+  "heading_deg": 83.0,
+  "first_onset": "11:10:00",
+  "median_onset": "16:30:00"
+ }
+}

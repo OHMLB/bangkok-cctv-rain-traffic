@@ -1,0 +1,17 @@
+{
+ "dry": {
+  "n_images": 98,
+  "car_pred_over_gt": 1.14,
+  "motorcycle_pred_over_gt": 0.415,
+  "bus_pred_over_gt": 1.538,
+  "truck_pred_over_gt": 0.871
+ },
+ "wet": {
+  "n_images": 23,
+  "car_pred_over_gt": 1.038,
+  "motorcycle_pred_over_gt": 0.091,
+  "bus_pred_over_gt": 4.0,
+  "truck_pred_over_gt": 1.143
+ },
+ "note": "small n (wet images are rare in the audited val set); motorcycle recall collapses on wet frames"
+}

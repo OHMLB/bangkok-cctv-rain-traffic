@@ -1,0 +1,199 @@
+{
+ "clusters": {
+  "k": 2,
+  "silhouette": 0.264,
+  "sizes": {
+   "evening-peak": 39,
+   "all-day busy": 61
+  }
+ },
+ "rain_effect": {
+  "n_obs": 46960,
+  "wet_share": 0.0865,
+  "headline_congestion4": {
+   "all": {
+    "coef": -0.0035,
+    "se": 0.0105,
+    "p": 0.7358,
+    "pct_of_dry": -0.7,
+    "dry_mean": 0.542
+   },
+   "peak": {
+    "coef": 0.0289,
+    "se": 0.0136,
+    "p": 0.0334,
+    "pct_of_dry": 5.3,
+    "dry_mean": 0.544
+   },
+   "offpeak": {
+    "coef": -0.0259,
+    "se": 0.0127,
+    "p": 0.0418,
+    "pct_of_dry": -4.8,
+    "dry_mean": 0.541
+   }
+  },
+  "cars": {
+   "all": {
+    "coef": 0.1371,
+    "se": 0.1736,
+    "p": 0.4296,
+    "pct_of_dry": 1.6,
+    "dry_mean": 8.335
+   },
+   "peak": {
+    "coef": 0.7045,
+    "se": 0.2386,
+    "p": 0.0032,
+    "pct_of_dry": 8.3,
+    "dry_mean": 8.449
+   },
+   "offpeak": {
+    "coef": -0.254,
+    "se": 0.192,
+    "p": 0.1858,
+    "pct_of_dry": -3.1,
+    "dry_mean": 8.253
+   }
+  },
+  "buses": {
+   "coef": -0.0202,
+   "se": 0.0134,
+   "p": 0.1302,
+   "pct_of_dry": -5.8,
+   "dry_mean": 0.351
+  },
+  "trucks": {
+   "coef": -0.0112,
+   "se": 0.0181,
+   "p": 0.5366,
+   "pct_of_dry": -3.6,
+   "dry_mean": 0.313
+  },
+  "robustness_openmeteo_rain": {
+   "all": {
+    "coef": -0.0221,
+    "se": 0.0038,
+    "p": 0.0,
+    "pct_of_dry": -4.1,
+    "dry_mean": 0.538
+   },
+   "peak": {
+    "coef": -0.01,
+    "se": 0.0075,
+    "p": 0.1839,
+    "pct_of_dry": -1.8,
+    "dry_mean": 0.547
+   },
+   "offpeak": {
+    "coef": -0.0118,
+    "se": 0.0044,
+    "p": 0.0077,
+    "pct_of_dry": -2.2,
+    "dry_mean": 0.529
+   }
+  },
+  "all_vehicles_congestion_idx": {
+   "all": {
+    "coef": -0.0124,
+    "se": 0.0106,
+    "p": 0.2429,
+    "pct_of_dry": -2.2,
+    "dry_mean": 0.552
+   },
+   "peak": {
+    "coef": 0.019,
+    "se": 0.0135,
+    "p": 0.1595,
+    "pct_of_dry": 3.4,
+    "dry_mean": 0.555
+   },
+   "offpeak": {
+    "coef": -0.0327,
+    "se": 0.013,
+    "p": 0.0119,
+    "pct_of_dry": -6.0,
+    "dry_mean": 0.549
+   }
+  },
+  "motorcycles_UNRELIABLE": {
+   "count": {
+    "coef": -0.4733,
+    "se": 0.0853,
+    "p": 0.0,
+    "pct_of_dry": -38.9,
+    "dry_mean": 1.217
+   },
+   "share": {
+    "coef": -0.0406,
+    "se": 0.0065,
+    "p": 0.0,
+    "pct_of_dry": -33.5,
+    "dry_mean": 0.121
+   },
+   "note": "detector motorcycle recall 41% dry vs 9% wet on audited images -> do not interpret"
+  },
+  "by_cluster": {
+   "all-day busy": {
+    "peak": {
+     "coef": 0.0465,
+     "se": 0.0162,
+     "p": 0.0041,
+     "pct_of_dry": 8.4,
+     "dry_mean": 0.555
+    },
+    "offpeak": {
+     "coef": -0.0215,
+     "se": 0.0188,
+     "p": 0.2548,
+     "pct_of_dry": -3.7,
+     "dry_mean": 0.576
+    }
+   },
+   "evening-peak": {
+    "peak": {
+     "coef": 0.013,
+     "se": 0.0195,
+     "p": 0.5049,
+     "pct_of_dry": 2.5,
+     "dry_mean": 0.526
+    },
+    "offpeak": {
+     "coef": -0.0313,
+     "se": 0.0134,
+     "p": 0.0195,
+     "pct_of_dry": -6.4,
+     "dry_mean": 0.487
+    }
+   }
+  },
+  "detector_conf_wet_vs_dry": {
+   "bus": {
+    "0": 0.588,
+    "1": 0.546
+   },
+   "car": {
+    "0": 0.67,
+    "1": 0.679
+   },
+   "motorcycle": {
+    "0": 0.46,
+    "1": 0.437
+   },
+   "truck": {
+    "0": 0.547,
+    "1": 0.543
+   }
+  }
+ },
+ "event_study": {
+  "n_onsets": 548,
+  "mean_dev_pre": -0.0148,
+  "mean_dev_0_60": -0.0201,
+  "mean_dev_70_120": -0.0404
+ },
+ "weekday_vs_weekend_congestion4": {
+  "false": 0.529,
+  "true": 0.435
+ }
+}

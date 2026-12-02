@@ -1,0 +1,25 @@
+# environment / editor
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+
+# raw data: download cctv_images.zip yourself (see README), extracted images are 1.6 GB
+data/raw/*.zip
+data/images/
+
+# large intermediates that the pipeline rebuilds
+data/interim/*.npy
+data/interim/detections_v1.parquet
+data/processed/cctv.duckdb
+data/processed/cctv.duckdb.wal
+
+# model weights: keep our own small models, skip downloadable / duplicate / training runs
+models/yolo11x.pt
+models/vehicles_current.pt
+models/runs/
+runs/
+
+# Ultralytics caches contain absolute paths
+*.cache
