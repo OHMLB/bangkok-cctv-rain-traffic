@@ -11,7 +11,7 @@ scipy
 matplotlib
 plotly
 pydeck
-streamlit
+streamlit>=1.68
 opencv-python-headless
 pillow
 requests

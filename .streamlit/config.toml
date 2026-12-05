@@ -1,0 +1,31 @@
+[theme]
+base = "light"
+primaryColor = "#1b1f24"
+backgroundColor = "#f4f5f7"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#1b1f24"
+# card tags: blue = rain (same hue as the rain area on the map), orange = traffic, gray = info, yellow = data gap
+blueColor = "#257de0"
+blueBackgroundColor = "#e4effc"
+blueTextColor = "#1559a8"
+orangeColor = "#f47230"
+orangeBackgroundColor = "#fdebdf"
+orangeTextColor = "#a8460f"
+grayColor = "#6b7480"
+grayBackgroundColor = "#eef0f3"
+grayTextColor = "#4a5360"
+yellowColor = "#d99a00"
+yellowBackgroundColor = "#fff3d1"
+yellowTextColor = "#8a5a00"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+address = "localhost"
+headless = true
+runOnSave = true
+fileWatcherType = "poll"
