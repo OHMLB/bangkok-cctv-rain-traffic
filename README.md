@@ -34,7 +34,7 @@
 | โมเดล A นับรถ: YOLO11x teacher → fine-tune YOLO11n student + crop classifier แก้คลาส truck | เสร็จ (v2) | `detect.py`, `truck_reclass.py` |
 | ตรวจทานป้ายรถ val 200 ภาพ แล้วประเมินทุกโมเดลกับป้ายที่ตรวจแล้ว | เสร็จ (ตรวจโดย Claude) | `audit.py`, `labels/audit/` |
 | วิเคราะห์หัวข้อ 13 และหัวข้อ 1 + จัดกลุ่มกล้องด้วย k-means | เสร็จ | `analysis_rain.py`, `analysis_traffic.py` |
-| BI dashboard: Streamlit 4 หน้า | โครงใช้ได้ ต้องเกลา | `dashboard/app.py` |
+| BI dashboard: Streamlit 2 หน้า (สถานการณ์รายวัน · ฝนกับรถทั้งสัปดาห์) | เสร็จ | `dashboard/main.py` |
 
 ## ต้องทำอะไรต่อ
 
@@ -57,7 +57,7 @@
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m src.cctv.config          # หลัง clone: แก้ path ของ symlink และ data.yaml ให้ตรงกับเครื่อง
-.venv/bin/streamlit run dashboard/app.py      # เปิด dashboard ได้เลย ไม่ต้องโหลดภาพ
+.venv/bin/streamlit run dashboard/main.py     # เปิด dashboard ได้เลย ภาพจากกล้องในแผงขวาจะขึ้นเมื่อแตกภาพไว้ที่ data/images/ (หรือตั้ง CCTV_IMAGES)
 ```
 
 ข้อมูลที่ผ่านการประมวลผลแล้ว (`data/processed/`, `data/interim/*.parquet`, `data/external/`) และโมเดลที่เราเทรน (`models/`) อยู่ใน repo แล้ว ทำให้เปิด dashboard และรันการวิเคราะห์ได้ทันที
@@ -83,7 +83,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 run_pipeline.py          รัน pipeline ทั้งหมด
 dags/                    Airflow DAG
 src/cctv/                โค้ดทุกขั้น (ingest, scrape, wet, detect, truck_reclass, audit, labeltool, analysis_*, aggregate)
-dashboard/app.py         Streamlit dashboard
+dashboard/main.py        Streamlit dashboard (page_day.py, page_week.py, common.py; ผลโมเดลของหน้าสัปดาห์สร้างด้วย build_rain_effect.py)
 labels/                  ป้ายรถ (v1, v2, audited), ผล audit, ป้ายเปียก/แห้ง, คู่มือแก้ป้าย
 models/                  โมเดลที่เทรนแล้ว (YOLO11n v1/v2, wet classifier)
 reports/                 findings_*.json, metrics, figures/
