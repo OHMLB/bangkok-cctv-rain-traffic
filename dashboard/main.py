@@ -10,7 +10,7 @@ import streamlit as st
 
 from common import style
 
-st.set_page_config(page_title="ฝน × รถ กรุงเทพฯ", page_icon="🌧️", layout="wide")
+st.set_page_config(page_title="ฝน × รถ กรุงเทพฯ", page_icon=":material/rainy:", layout="wide")
 style()
 st.navigation([st.Page("page_day.py", title="สถานการณ์รายวัน", default=True),
                st.Page("page_week.py", title="ฝนกับรถทั้งสัปดาห์", url_path="week")], position="hidden").run()

@@ -209,7 +209,7 @@ def traffic_chart() -> go.Figure:
                     customdata=wet_txt, hovertemplate="%{customdata}<extra></extra>")     # hover row only, no line
     top = max(float(traffic_by_time(g).smooth.max()) for g in LABEL) * 1.18
     peak_label(fig, t_sel.smooth, DAY_LINE[dt], f"{LABEL[dt]} ", top * 0.95)
-    layout(fig, margin=dict(l=0, r=8, t=18, b=0), hovermode="x unified")
+    layout(fig, margin=dict(l=0, r=22, t=18, b=0), hovermode="x unified")     # r: room for the 21:00 label
     time_axes(fig, top)
     return fig
 

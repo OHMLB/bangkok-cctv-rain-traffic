@@ -379,7 +379,7 @@ def day_chart(cam: int) -> go.Figure:
                     name="รถยนต์", hovertemplate="รถยนต์ %{y:.0%}<extra></extra>")
     fig.add_vline(x=pd.Timestamp(f"{day} {t}"), line=dict(color="#1d2733", width=1.5))
     top = np.nanmax(np.r_[smooth.values, c.cong_norm.values, 1.0]) * 1.08
-    fig.update_layout(margin=dict(l=0, r=6, t=6, b=0), showlegend=False, plot_bgcolor="#fff",
+    fig.update_layout(margin=dict(l=0, r=20, t=6, b=0), showlegend=False, plot_bgcolor="#fff",   # r: room for the 21:00 label
                       paper_bgcolor="#fff", hovermode="x unified", font=dict(family=FONT, size=11, color="#59626e"),
                       hoverlabel=dict(bgcolor="#1d2733", font_color="#fff", bordercolor="#1d2733"))
     fig.update_xaxes(tickformat="%H:%M", hoverformat="%H:%M", dtick=3 * 3600 * 1000, showgrid=False, linecolor="#e4e7eb",
